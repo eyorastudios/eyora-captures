@@ -1,366 +1,187 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#171412">
-
-  <title>EYORA CAPTURES | Event Photography</title>
-  <meta name="description" content="EYORA CAPTURES — wedding photography and cinematic wedding films. Preserving your moments forever.">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#0b0a12">
+  <meta name="description" content="A quieter, more personal space for private conversations.">
+  <title>Our Chat</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
 </head>
-
 <body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
 
-  <!-- NAVIGATION -->
-  <header class="header">
-    <a href="#home" class="logo" aria-label="EYORA CAPTURES home">
-      <img src="logo.webp" alt="EYORA CAPTURES — Event Photography" class="brand-logo">
-    </a>
+  <!-- Sign in -->
+  <main id="login" class="screen hidden">
+    <div class="auth-layout">
+      <section class="auth-story" aria-label="About Our Chat">
+        <div class="brand-lockup">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none">
+              <path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor" opacity=".96"/>
+              <circle cx="17" cy="20" r="1.8" fill="#171225"/>
+              <circle cx="24" cy="20" r="1.8" fill="#171225"/>
+              <circle cx="31" cy="20" r="1.8" fill="#171225"/>
+            </svg>
+          </span>
+          <span class="brand-name">our<span>chat</span></span>
+        </div>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-      <span></span>
-      <span></span>
-    </button>
-
-    <nav class="navigation" id="navigation">
-      <a href="#home" class="nav-link active">Home</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#portfolio" class="nav-link">Portfolio <span class="down-arrow">⌄</span></a>
-      <a href="#services" class="nav-link">Services</a>
-      <a href="#stories" class="nav-link">Stories</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
-
-    <a href="#contact" class="header-cta">
-      Enquire Now <span>↗</span>
-    </a>
-  </header>
-
-
-  <!-- HERO SECTION -->
-  <main>
-
-    <section class="hero" id="home">
-
-      <div class="hero-background"></div>
-      <div class="hero-overlay"></div>
-
-      <div class="hero-container">
-
-        <!-- LEFT CONTENT -->
-        <div class="hero-content">
-
-          <div class="eyebrow">
-            <span class="eyebrow-line"></span>
-            <span id="heroEyebrow">PHOTOGRAPHY & FILMS</span>
+        <div class="story-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A SPACE OF YOUR OWN</div>
+          <h1>Keep the moments.<br><span>Lose the noise.</span></h1>
+          <p>A little corner of the internet for conversations that matter. No feeds, no crowds — just the people you choose.</p>
+          <div class="story-points">
+            <div class="story-point">
+              <span class="point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 2.9 8.2 7 10 4.1-1.8 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span><strong>Room protected</strong><small>Access with your shared room details</small></span>
+            </div>
+            <div class="story-point">
+              <span class="point-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>
+              </span>
+              <span><strong>Here, as it happens</strong><small>Messages arrive in real time</small></span>
+            </div>
           </div>
+        </div>
 
-          <h1 class="hero-title">
-            <span id="titleLineOne">Feel the</span>
-            <span class="title-bottom">
-              <span id="titleLineTwo">Moment</span>
-              <em id="titleAccent">Forever</em>
+        <div class="story-footer">
+          <span class="footer-orbit" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span>MADE FOR MEANINGFUL MOMENTS</span>
+          <span class="footer-version">A QUIETER KIND OF CHAT</span>
+        </div>
+        <div class="story-orb" aria-hidden="true"></div>
+      </section>
+
+      <section class="auth-main">
+        <form id="loginForm" class="card" autocomplete="off">
+          <div class="mobile-brand brand-lockup">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none"><path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="#171225"/><circle cx="24" cy="20" r="1.8" fill="#171225"/><circle cx="31" cy="20" r="1.8" fill="#171225"/></svg>
             </span>
-          </h1>
-
-          <p class="hero-description" id="heroDescription">
-            Capturing real emotions, timeless moments, and stories
-            that stay with you forever.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#portfolio" class="btn-primary">
-              View Portfolio <span>⟶</span>
-            </a>
-
-            <button class="btn-secondary" id="showreelButton">
-              <span class="play-icon">▶</span>
-              Showreel
-            </button>
+            <span class="brand-name">our<span>chat</span></span>
           </div>
 
-        </div>
+          <div class="form-heading">
+            <div class="eyebrow">WELCOME TO YOUR SPACE</div>
+            <h2>Come on in.</h2>
+            <p>Enter your details to open your private room.</p>
+          </div>
 
-
-        <!-- RIGHT PHOTO COLLAGE -->
-        <div class="visual-stage">
-
-          <div class="glow-circle"></div>
-
-          <!-- AERIAL CARD -->
-          <a href="#portfolio" class="photo-card aerial-card">
-            <img
-              src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=85"
-              alt="Beautiful aerial landscape">
-          </a>
-
-          <!-- EVENT CARD -->
-          <a href="#portfolio" class="photo-card event-card">
-            <img
-              src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=85"
-              alt="Live concert event">
-          </a>
-
-          <!-- PORTRAIT CARD -->
-          <a href="#portfolio" class="photo-card portrait-card">
-            <img
-              src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=85"
-              alt="Portrait photography">
-          </a>
-
-          <!-- MAIN WEDDING CARD -->
-          <a href="#portfolio" class="photo-card main-card">
-
-            <img
-              src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1200&q=90"
-              alt="Wedding couple photography">
-
-          </a>
-
-        </div>
-
-
-        <!-- HERO STATISTICS -->
-        <div class="hero-stats">
-
-          <div class="stat-item">
-            <span class="stat-icon">◎</span>
-            <div>
-              <strong>500+</strong>
-              <small>Events Covered</small>
+          <div class="field-group">
+            <label for="name">Your name</label>
+            <div class="field-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-3.2 3.1-5 7-5s6.3 1.8 7 5"/></svg>
+              <input id="name" maxlength="24" required autocapitalize="words" placeholder="What should we call you?">
             </div>
           </div>
 
-          <div class="stat-item">
-            <span class="stat-icon">☆</span>
-            <div>
-              <strong>6+</strong>
-              <small>Years of Experience</small>
+          <div class="field-group">
+            <label for="room">Room name</label>
+            <div class="field-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M8 9h8M8 13h5"/></svg>
+              <input id="room" maxlength="40" required autocapitalize="off" placeholder="Give your room a name">
             </div>
           </div>
 
-          <div class="stat-item">
-            <span class="stat-icon">♧</span>
-            <div>
-              <strong>100%</strong>
-              <small>Client Satisfaction</small>
+          <div class="field-group">
+            <label for="password">Room password</label>
+            <div class="field-wrap">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2"/></svg>
+              <input id="password" type="password" minlength="6" maxlength="100" required placeholder="At least 6 characters" autocomplete="current-password">
             </div>
+            <small class="field-hint">Use the same room name and password as the other person.</small>
           </div>
 
-        </div>
-
-
-        <!-- SOCIAL LINKS -->
-        <div class="social-links">
-          <a href="#" aria-label="Instagram" class="social-link">◎</a>
-          <a href="#" aria-label="YouTube" class="social-link">▶</a>
-          <a href="#" aria-label="WhatsApp" class="social-link">◉</a>
-        </div>
-
-
-        <!-- SLIDE DOTS -->
-        <div class="hero-dots">
-          <button class="hero-dot active" data-slide="0" aria-label="Slide 1"></button>
-          <button class="hero-dot" data-slide="1" aria-label="Slide 2"></button>
-          <button class="hero-dot" data-slide="2" aria-label="Slide 3"></button>
-          <button class="hero-dot" data-slide="3" aria-label="Slide 4"></button>
-        </div>
-
-      </div>
-    </section>
-
-
-    <!-- ABOUT SECTION -->
-    <section class="section about-section" id="about">
-
-      <div class="section-heading">
-        <span class="section-eyebrow">A LITTLE ABOUT US</span>
-        <h2>Every moment has a <em>story.</em></h2>
-      </div>
-
-      <div class="about-grid">
-        <div class="about-image">
-          <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85"
-            alt="Wedding photography">
-        </div>
-
-        <div class="about-content">
-          <span class="section-eyebrow">THE ART OF PRESERVING MEMORIES</span>
-          <h3>We don't just capture pictures. We capture feelings.</h3>
-          <p>
-            At EYORA CAPTURES, we believe every photograph has
-            a story behind it. From intimate wedding moments to
-            grand celebrations, we turn your memories into timeless art.
-          </p>
-          <p>
-            Our approach combines creativity, cinematic storytelling
-            and attention to every little detail.
-          </p>
-          <a href="#contact" class="text-link">Let's create memories <span>⟶</span></a>
-        </div>
-      </div>
-
-    </section>
-
-
-    <!-- PORTFOLIO SECTION -->
-    <section class="section portfolio-section" id="portfolio">
-
-      <div class="section-heading">
-        <span class="section-eyebrow">OUR SELECTED WORK</span>
-        <h2>Stories told through <em>frames.</em></h2>
-        <p>A collection of moments that deserve to last forever.</p>
-      </div>
-
-      <div class="portfolio-grid">
-        <a href="#contact" class="portfolio-item">
-          <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1000&q=85" alt="Wedding couple portrait">
-          <div class="portfolio-caption"><span>01 / WEDDINGS</span><h3>Forever Begins Here</h3></div>
-        </a>
-        <a href="#contact" class="portfolio-item">
-          <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=85" alt="Wedding ceremony">
-          <div class="portfolio-caption"><span>02 / WEDDINGS</span><h3>A Day to Remember</h3></div>
-        </a>
-        <a href="#contact" class="portfolio-item">
-          <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85" alt="Bride and groom wedding moment">
-          <div class="portfolio-caption"><span>03 / WEDDINGS</span><h3>Beautifully Together</h3></div>
-        </a>
-        <a href="#contact" class="portfolio-item">
-          <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=1000&q=85" alt="Wedding celebration">
-          <div class="portfolio-caption"><span>04 / WEDDINGS</span><h3>Moments Forever</h3></div>
-        </a>
-      </div></section>
-
-
-    <!-- SERVICES SECTION -->
-    <section class="section services-section" id="services">
-
-      <div class="section-heading">
-        <span class="section-eyebrow">WHAT WE DO</span>
-        <h2>Made for moments <em>that matter.</em></h2>
-      </div>
-
-      <div class="services-grid">
-        <div class="service-card"><span>01</span><div class="service-icon">♡</div><h3>Wedding Photography</h3><p>Honest emotions and timeless photographs from your wedding day.</p></div>
-        <div class="service-card"><span>02</span><div class="service-icon">▶</div><h3>Cinematic Wedding Films</h3><p>Your wedding story crafted into a beautiful film.</p></div>
-        <div class="service-card"><span>03</span><div class="service-icon">✧</div><h3>Pre-Wedding Shoots</h3><p>Creative portraits that celebrate your story together.</p></div>
-        <div class="service-card"><span>04</span><div class="service-icon">⌁</div><h3>Wedding Drone Films</h3><p>A breathtaking view of your celebration.</p></div>
-      </div></section>
-
-
-    <!-- STORIES SECTION -->
-    <section class="stories-section" id="stories">
-      <div class="stories-overlay"></div>
-
-      <div class="stories-content">
-        <span class="section-eyebrow">THE EYORA EXPERIENCE</span>
-        <h2>"Some moments pass.<br>Some moments stay <em>forever.</em>"</h2>
-        <p>Feel the moment. Relive the story. Forever.</p>
-        <a href="#contact" class="btn-primary">Create Your Story <span>⟶</span></a>
-      </div>
-    </section>
-
-
-    <!-- CONTACT SECTION -->
-    <section class="section contact-section" id="contact">
-
-      <div class="contact-grid">
-
-        <div class="contact-content">
-          <span class="section-eyebrow">LET'S MAKE IT HAPPEN</span>
-          <h2>Your story deserves to be <em>remembered.</em></h2>
-          <p>Tell us about your special occasion. Let's create something beautiful together.</p>
-
-          <div class="contact-detail">
-            <span>✉</span>
-            <div>
-              <small>EMAIL</small>
-              <p>Get in touch with EYORA CAPTURES</p>
-            </div>
-          </div>
-
-          <div class="contact-detail">
-            <span>◉</span>
-            <div>
-              <small>LOCATION</small>
-              <p>Andhra Pradesh, India</p>
-            </div>
-          </div>
-        </div>
-
-        <form class="contact-form" id="contactForm">
-
-          <h3>Tell us about your event.</h3>
-
-          <label for="name">Your Name</label>
-          <input type="text" id="name" placeholder="Enter your name" required>
-
-          <label for="phone">Phone Number</label>
-          <input type="tel" id="phone" placeholder="Enter your phone number" required>
-
-          <label for="eventType">Event Type</label>
-          <select id="eventType" required>
-            <option value="">Select your event</option>
-            <option>Wedding Photography</option>
-            <option>Pre-Wedding Shoot</option>
-            <option>Wedding Photography</option>
-            <option>Cinematic Films</option>
-            <option>Wedding Cinematic Film</option>
-            <option>Pre-Wedding Shoot</option>
-          </select>
-
-          <label for="message">Tell us more</label>
-          <textarea id="message" rows="3" placeholder="Your event date, location and details..."></textarea>
-
-          <button type="submit" class="btn-primary submit-btn">
-            Send Enquiry <span>⟶</span>
+          <button type="submit" id="joinBtn" class="primary">
+            <span>Enter your room</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
           </button>
-
+          <p id="loginError" class="error" role="alert"></p>
+          <div class="form-foot"><span class="mini-lock" aria-hidden="true">⌑</span> Your room is only for the people you invite.</div>
         </form>
-
-      </div>
-
-    </section>
-
+      </section>
+    </div>
   </main>
 
-
-  <!-- FOOTER -->
-  <footer class="footer">
-    <a href="#home" class="footer-logo"><img src="logo.webp" alt="EYORA CAPTURES" class="footer-brand-logo"></a>
-    <p>Feel the Moment Forever.</p>
-    <div class="footer-bottom">
-      <span>© <span id="year"></span> EYORA CAPTURES. All rights reserved.</span>
-      <a href="#home">Back to top ↑</a>
-    </div>
-  </footer>
-
-
-  <!-- SHOWREEL MODAL -->
-  <div class="video-modal" id="videoModal" aria-hidden="true">
-    <div class="video-modal-content">
-      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
-      <div id="videoContainer">
-        <div class="video-placeholder">
-          <span class="play-icon large">▶</span>
-          <h3>EYORA CAPTURES Showreel</h3>
-          <p>Your cinematic story begins here.</p>
-          <small>Add your YouTube or Vimeo showreel link in script.js.</small>
+  <!-- Conversation -->
+  <section id="chat" class="chat hidden">
+    <div class="chat-frame">
+      <aside class="side-panel" aria-label="Chat information">
+        <div class="brand-lockup sidebar-brand">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="#171225"/><circle cx="24" cy="20" r="1.8" fill="#171225"/><circle cx="31" cy="20" r="1.8" fill="#171225"/></svg>
+          </span>
+          <span class="brand-name">our<span>chat</span></span>
         </div>
-      </div>
+
+        <div class="sidebar-section-label">YOUR SPACE</div>
+        <div class="room-tile">
+          <span class="room-tile-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M8 9h8M8 13h5"/></svg>
+          </span>
+          <span class="room-tile-copy"><strong>Private room</strong><small>Your personal conversation</small></span>
+          <span class="room-live-dot" aria-label="Room active"></span>
+        </div>
+
+        <div class="sidebar-bottom">
+          <div class="privacy-card">
+            <span class="privacy-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 2.9 8.2 7 10 4.1-1.8 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <strong>A space that feels personal.</strong>
+            <p>Your room is protected by its shared sign-in details. Keep them between you.</p>
+          </div>
+          <div class="sidebar-note"><span class="note-dot"></span> A QUIETER KIND OF CHAT</div>
+        </div>
+      </aside>
+
+      <main class="conversation-panel">
+        <header class="bar">
+          <div id="peerAvatar" class="avatar" aria-hidden="true">…</div>
+          <div class="who">
+            <div id="peerName" class="name">Connecting…</div>
+            <div id="peerStatus" class="status"></div>
+          </div>
+          <div class="header-room-label"><span></span> PRIVATE CONVERSATION</div>
+          <button id="logoutBtn" class="icon" type="button" aria-label="Sign out" title="Sign out">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></svg>
+            <span>Sign out</span>
+          </button>
+        </header>
+
+        <div id="banner" class="banner hidden" role="status"></div>
+        <div class="conversation-topline"><span>YOUR CONVERSATION</span><i></i></div>
+        <div id="messages" class="messages" aria-live="polite"></div>
+
+        <button id="toBottom" class="to-bottom hidden" type="button" aria-label="Jump to latest message">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          <span id="unreadCount" class="badge"></span>
+        </button>
+
+        <form id="composer" class="composer">
+          <div class="composer-shell">
+            <textarea id="input" rows="1" maxlength="4000" placeholder="Write something thoughtful…" aria-label="Message" enterkeyhint="send"></textarea>
+            <div class="composer-bottom">
+              <span class="composer-hint">ENTER TO SEND <i>·</i> SHIFT + ENTER FOR A NEW LINE</span>
+              <button id="sendBtn" class="send" type="submit" aria-label="Send" disabled>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5.5 16-3-6-7.5-2Z"/><path d="m11.5 14 4-4"/></svg>
+              </button>
+            </div>
+          </div>
+        </form>
+      </main>
     </div>
-  </div>
+  </section>
 
-
-  <script src="script.js"></script>
-
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
 </body>
 </html>
