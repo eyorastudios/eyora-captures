@@ -1269,3 +1269,125 @@ footer {
     font-size: 25px;
   }
 }
+
+/* ===== EYORA STORIES SECTION ===== */
+
+.stories-section {
+  padding: 110px 6%;
+  background: #100b08;
+}
+
+.stories-section .section-heading {
+  max-width: 720px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.stories-section .section-eyebrow {
+  color: var(--gold-light);
+  font-size: 11px;
+  letter-spacing: 5px;
+}
+
+.stories-section .section-heading h2 {
+  margin: 16px 0;
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(42px, 5vw, 65px);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.stories-section .section-heading h2 em {
+  color: var(--gold);
+}
+
+.stories-section .section-heading p {
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.stories-section .stories-grid {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.stories-section .story-card {
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #26170f, #130d09);
+  transition: transform .35s ease, border-color .35s ease;
+}
+
+.stories-section .story-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--gold);
+}
+
+.stories-section .story-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.stories-section .story-card:hover img {
+  transform: scale(1.05);
+}
+
+.stories-section .story-copy {
+  padding: 25px;
+}
+
+.stories-section .story-copy span {
+  color: var(--gold-light);
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.stories-section .story-copy h3 {
+  margin: 12px 0;
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 27px;
+  font-weight: 500;
+}
+
+.stories-section .story-copy p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.stories-section .story-copy a {
+  display: inline-block;
+  margin-top: 17px;
+  color: var(--gold);
+  font-size: 13px;
+}
+
+/* STORIES RESPONSIVE */
+
+@media(max-width: 850px) {
+  .stories-section .stories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width: 600px) {
+  .stories-section {
+    padding: 75px 6%;
+  }
+
+  .stories-section .stories-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stories-section .story-card img {
+    height: 240px;
+  }
+}
