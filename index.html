@@ -2,186 +2,240 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-  <meta name="theme-color" content="#0b0a12">
-  <meta name="description" content="A quieter, more personal space for private conversations.">
-  <title>Our Chat</title>
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joshra Photography — Feel the Moment Forever</title>
+  <meta name="description" content="Joshra Photography & Films — wedding, portrait, event and aerial photography and cinematic films. Real emotions, timeless moments.">
+  <meta name="theme-color" content="#14100d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Pinyon+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
-  <div class="ambient ambient-one" aria-hidden="true"></div>
-  <div class="ambient ambient-two" aria-hidden="true"></div>
 
-  <!-- Sign in -->
-  <main id="login" class="screen hidden">
-    <div class="auth-layout">
-      <section class="auth-story" aria-label="About Our Chat">
-        <div class="brand-lockup">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none">
-              <path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor" opacity=".96"/>
-              <circle cx="17" cy="20" r="1.8" fill="#171225"/>
-              <circle cx="24" cy="20" r="1.8" fill="#171225"/>
-              <circle cx="31" cy="20" r="1.8" fill="#171225"/>
-            </svg>
-          </span>
-          <span class="brand-name">our<span>chat</span></span>
-        </div>
+<!-- ═════════ Header ═════════ -->
+<header class="header" id="header">
+  <a href="#home" class="logo" aria-label="Joshra Photography – home">
+    <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#logo"/></svg>
+    <span class="logo-text"><b>Joshra</b><span>Photography</span></span>
+  </a>
 
-        <div class="story-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> A SPACE OF YOUR OWN</div>
-          <h1>Keep the moments.<br><span>Lose the noise.</span></h1>
-          <p>A little corner of the internet for conversations that matter. No feeds, no crowds — just the people you choose.</p>
-          <div class="story-points">
-            <div class="story-point">
-              <span class="point-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 2.9 8.2 7 10 4.1-1.8 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-              </span>
-              <span><strong>Room protected</strong><small>Access with your shared room details</small></span>
-            </div>
-            <div class="story-point">
-              <span class="point-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none"><path d="M4 12h3l2-6 4 12 2-6h5"/></svg>
-              </span>
-              <span><strong>Here, as it happens</strong><small>Messages arrive in real time</small></span>
-            </div>
-          </div>
-        </div>
-
-        <div class="story-footer">
-          <span class="footer-orbit" aria-hidden="true"><i></i><i></i><i></i></span>
-          <span>MADE FOR MEANINGFUL MOMENTS</span>
-          <span class="footer-version">A QUIETER KIND OF CHAT</span>
-        </div>
-        <div class="story-orb" aria-hidden="true"></div>
-      </section>
-
-      <section class="auth-main">
-        <form id="loginForm" class="card" autocomplete="off">
-          <div class="mobile-brand brand-lockup">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 48 48" fill="none"><path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="#171225"/><circle cx="24" cy="20" r="1.8" fill="#171225"/><circle cx="31" cy="20" r="1.8" fill="#171225"/></svg>
-            </span>
-            <span class="brand-name">our<span>chat</span></span>
-          </div>
-
-          <div class="form-heading">
-            <div class="eyebrow">WELCOME TO YOUR SPACE</div>
-            <h2>Come on in.</h2>
-            <p>Enter your details to open your private room.</p>
-          </div>
-
-          <div class="field-group">
-            <label for="name">Your name</label>
-            <div class="field-wrap">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.7-3.2 3.1-5 7-5s6.3 1.8 7 5"/></svg>
-              <input id="name" maxlength="24" required autocapitalize="words" placeholder="What should we call you?">
-            </div>
-          </div>
-
-          <div class="field-group">
-            <label for="room">Room name</label>
-            <div class="field-wrap">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M8 9h8M8 13h5"/></svg>
-              <input id="room" maxlength="40" required autocapitalize="off" placeholder="Give your room a name">
-            </div>
-          </div>
-
-          <div class="field-group">
-            <label for="password">Room password</label>
-            <div class="field-wrap">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v2"/></svg>
-              <input id="password" type="password" minlength="6" maxlength="100" required placeholder="At least 6 characters" autocomplete="current-password">
-            </div>
-            <small class="field-hint">Use the same room name and password as the other person.</small>
-          </div>
-
-          <button type="submit" id="joinBtn" class="primary">
-            <span>Enter your room</span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-          </button>
-          <p id="loginError" class="error" role="alert"></p>
-          <div class="form-foot"><span class="mini-lock" aria-hidden="true">⌑</span> Your room is only for the people you invite.</div>
-        </form>
-      </section>
+  <nav class="nav" id="nav" aria-label="Main">
+    <a href="#home" data-s="home" class="active">Home</a>
+    <a href="#about" data-s="about">About</a>
+    <div class="has-menu">
+      <button type="button" data-s="portfolio" aria-haspopup="true">Portfolio <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#chevron-down"/></svg></button>
+      <div class="menu">
+        <a href="#portfolio" data-filter="all">All Work</a>
+        <a href="#portfolio" data-filter="weddings">Weddings</a>
+        <a href="#portfolio" data-filter="portraits">Portraits</a>
+        <a href="#portfolio" data-filter="events">Events</a>
+        <a href="#portfolio" data-filter="aerials">Aerials</a>
+        <a href="#portfolio" data-filter="films">Films</a>
+      </div>
     </div>
-  </main>
+    <a href="#services" data-s="services">Services</a>
+    <a href="#stories" data-s="stories">Stories</a>
+    <a href="#contact" data-s="contact">Contact</a>
+  </nav>
 
-  <!-- Conversation -->
-  <section id="chat" class="chat hidden">
-    <div class="chat-frame">
-      <aside class="side-panel" aria-label="Chat information">
-        <div class="brand-lockup sidebar-brand">
-          <span class="brand-mark" aria-hidden="true">
-            <svg viewBox="0 0 48 48" fill="none"><path d="M10 13.5A5.5 5.5 0 0 1 15.5 8h17a5.5 5.5 0 0 1 5.5 5.5v13a5.5 5.5 0 0 1-5.5 5.5H22l-9.5 7v-7h-1A5.5 5.5 0 0 1 6 26.5v-13Z" fill="currentColor"/><circle cx="17" cy="20" r="1.8" fill="#171225"/><circle cx="24" cy="20" r="1.8" fill="#171225"/><circle cx="31" cy="20" r="1.8" fill="#171225"/></svg>
-          </span>
-          <span class="brand-name">our<span>chat</span></span>
-        </div>
+  <a href="#contact" class="btn btn-outline enquire">Enquire Now <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#arrow-ur"/></svg></a>
+  <button class="nav-toggle" id="navToggle" type="button" aria-label="Open menu" aria-expanded="false">
+    <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#menu"/></svg>
+  </button>
+</header>
 
-        <div class="sidebar-section-label">YOUR SPACE</div>
-        <div class="room-tile">
-          <span class="room-tile-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none"><path d="M4 7.5A2.5 2.5 0 0 1 6.5 5h11A2.5 2.5 0 0 1 20 7.5v9a2.5 2.5 0 0 1-2.5 2.5h-11A2.5 2.5 0 0 1 4 16.5v-9Z"/><path d="M8 9h8M8 13h5"/></svg>
-          </span>
-          <span class="room-tile-copy"><strong>Private room</strong><small>Your personal conversation</small></span>
-          <span class="room-live-dot" aria-label="Room active"></span>
-        </div>
+<nav class="dots" aria-label="Sections">
+  <a href="#home" data-s="home" class="active" aria-label="Home"></a>
+  <a href="#about" data-s="about" aria-label="About"></a>
+  <a href="#portfolio" data-s="portfolio" aria-label="Portfolio"></a>
+  <a href="#services" data-s="services" aria-label="Services"></a>
+  <a href="#stories" data-s="stories" aria-label="Stories"></a>
+  <a href="#contact" data-s="contact" aria-label="Contact"></a>
+</nav>
 
-        <div class="sidebar-bottom">
-          <div class="privacy-card">
-            <span class="privacy-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 5 6v5c0 4.5 2.9 8.2 7 10 4.1-1.8 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-            </span>
-            <strong>A space that feels personal.</strong>
-            <p>Your room is protected by its shared sign-in details. Keep them between you.</p>
-          </div>
-          <div class="sidebar-note"><span class="note-dot"></span> A QUIETER KIND OF CHAT</div>
-        </div>
-      </aside>
+<main>
+<!-- ═════════ Hero ═════════ -->
+<section class="hero" id="home" data-section>
+  <div class="hero-bg"></div>
+  <div class="hero-sun"></div>
+  <svg class="mountains" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true">
+    <path class="m1" d="M0 190 C120 150 220 175 330 135 C450 92 520 150 650 118 C780 86 860 150 1000 108 C1120 76 1220 130 1440 90 L1440 300 L0 300Z"/>
+    <path class="m2" d="M0 235 C140 195 250 225 380 190 C520 150 600 215 760 185 C900 160 1000 215 1140 185 C1260 160 1350 195 1440 170 L1440 300 L0 300Z"/>
+    <path class="m3" d="M0 285 C200 270 330 292 520 276 C640 266 700 232 790 222 C860 212 930 236 1010 250 C1120 270 1250 262 1440 250 L1440 300 L0 300Z"/>
+  </svg>
 
-      <main class="conversation-panel">
-        <header class="bar">
-          <div id="peerAvatar" class="avatar" aria-hidden="true">…</div>
-          <div class="who">
-            <div id="peerName" class="name">Connecting…</div>
-            <div id="peerStatus" class="status"></div>
-          </div>
-          <div class="header-room-label"><span></span> PRIVATE CONVERSATION</div>
-          <button id="logoutBtn" class="icon" type="button" aria-label="Sign out" title="Sign out">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="m16 17 5-5-5-5M21 12H9"/></svg>
-            <span>Sign out</span>
-          </button>
-        </header>
-
-        <div id="banner" class="banner hidden" role="status"></div>
-        <div class="conversation-topline"><span>YOUR CONVERSATION</span><i></i></div>
-        <div id="messages" class="messages" aria-live="polite"></div>
-
-        <button id="toBottom" class="to-bottom hidden" type="button" aria-label="Jump to latest message">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
-          <span id="unreadCount" class="badge"></span>
-        </button>
-
-        <form id="composer" class="composer">
-          <div class="composer-shell">
-            <textarea id="input" rows="1" maxlength="4000" placeholder="Write something thoughtful…" aria-label="Message" enterkeyhint="send"></textarea>
-            <div class="composer-bottom">
-              <span class="composer-hint">ENTER TO SEND <i>·</i> SHIFT + ENTER FOR A NEW LINE</span>
-              <button id="sendBtn" class="send" type="submit" aria-label="Send" disabled>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5.5 16-3-6-7.5-2Z"/><path d="m11.5 14 4-4"/></svg>
-              </button>
-            </div>
-          </div>
-        </form>
-      </main>
+  <div class="hero-copy">
+    <span class="eyebrow reveal">Photography &amp; Films</span>
+    <h1>
+      <span class="line reveal" data-d=".1">Feel the</span>
+      <span class="line reveal" data-d=".2">Moment <span class="script">Forever</span></span>
+    </h1>
+    <p class="hero-sub reveal" id="heroSub" data-d=".3">Capturing real emotions, timeless moments, and stories that stay with you forever.</p>
+    <div class="hero-actions reveal" data-d=".4">
+      <a href="#portfolio" class="btn btn-cream">View Portfolio <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></a>
+      <button type="button" class="btn btn-glass" id="showreelBtn">
+        <span class="play-dot"><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#play"/></svg></span> Showreel
+      </button>
     </div>
-  </section>
+  </div>
 
-  <div id="toast" class="toast" role="status"></div>
-  <script src="/app.js"></script>
+  <div class="stage" id="stage" aria-label="Featured work">
+    <div class="ring"></div>
+
+    <button type="button" class="card card-main" data-cat="weddings">
+      <div class="card-media ph ph-weddings" data-slot><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#camera"/></svg></div>
+      <span class="win-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="expand" aria-hidden="true"><svg class="ic"><use href="/img/icons.svg#expand"/></svg></span>
+      <span class="card-label"><span class="badge"><svg class="ic"><use href="/img/icons.svg#camera"/></svg></span>Weddings<span class="heart"><svg class="ic"><use href="/img/icons.svg#heart"/></svg></span></span>
+    </button>
+
+    <button type="button" class="card card-aerials" data-cat="aerials">
+      <div class="card-media ph ph-aerials" data-slot><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#drone"/></svg></div>
+      <span class="card-label"><svg class="ic"><use href="/img/icons.svg#drone"/></svg>Aerials</span>
+    </button>
+
+    <button type="button" class="card card-events" data-cat="events">
+      <div class="card-media ph ph-events" data-slot><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#calendar"/></svg></div>
+      <span class="card-label"><svg class="ic"><use href="/img/icons.svg#calendar"/></svg>Events</span>
+    </button>
+
+    <button type="button" class="card card-portraits" data-cat="portraits">
+      <div class="card-media ph ph-portraits" data-slot><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#user"/></svg></div>
+      <span class="card-label"><svg class="ic"><use href="/img/icons.svg#user"/></svg>Portraits</span>
+    </button>
+  </div>
+
+  <div class="hero-foot">
+    <div class="stats reveal" data-d=".5">
+      <div class="stat"><svg class="ic"><use href="/img/icons.svg#camera"/></svg><div><b id="stEvents">500+</b><small>Events Covered</small></div></div>
+      <div class="stat"><svg class="ic"><use href="/img/icons.svg#star"/></svg><div><b id="stYears">6+</b><small>Years of Experience</small></div></div>
+      <div class="stat"><svg class="ic"><use href="/img/icons.svg#users"/></svg><div><b id="stSat">100%</b><small>Client Satisfaction</small></div></div>
+    </div>
+    <div class="socials reveal" data-d=".6">
+      <a href="#" id="lnkIg" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="/img/icons.svg#instagram"/></svg></a>
+      <a href="#" id="lnkYt" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic"><use href="/img/icons.svg#youtube"/></svg></a>
+      <a href="#" id="lnkWa" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic"><use href="/img/icons.svg#whatsapp"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ About ═════════ -->
+<section class="section" id="about" data-section>
+  <div class="about">
+    <div class="about-frame reveal"><div class="card-media ph ph-portraits" id="aboutSlot"><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#user"/></svg></div></div>
+    <div class="about-copy reveal" data-d=".15">
+      <span class="eyebrow flush">About Us</span>
+      <h3>We don’t just take pictures — we keep feelings.</h3>
+      <p>Every wedding, portrait and celebration is a story unfolding in real time. We stay quiet, watchful and close, so the laughter, the tears and the glances in between are all still there when you look back.</p>
+      <p>From intimate portraits to grand celebrations and sweeping aerial shots, our approach is simple: natural light, honest emotion and a cinematic eye for detail.</p>
+      <div class="about-stats">
+        <div><b data-stat="events">500+</b><span>Events Covered</span></div>
+        <div><b data-stat="years">6+</b><span>Years of Experience</span></div>
+        <div><b data-stat="satisfaction">100%</b><span>Client Satisfaction</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ Portfolio ═════════ -->
+<section class="section" id="portfolio" data-section>
+  <div class="section-head reveal">
+    <span class="eyebrow">Portfolio</span>
+    <h2>Stories we’ve <em>framed</em></h2>
+    <p>A glimpse into the moments we’ve had the honour of capturing.</p>
+  </div>
+  <div class="filters reveal" id="filters" role="tablist">
+    <button class="chip active" data-filter="all" type="button">All</button>
+    <button class="chip" data-filter="weddings" type="button">Weddings</button>
+    <button class="chip" data-filter="portraits" type="button">Portraits</button>
+    <button class="chip" data-filter="events" type="button">Events</button>
+    <button class="chip" data-filter="aerials" type="button">Aerials</button>
+    <button class="chip" data-filter="films" type="button">Films</button>
+  </div>
+  <div class="gallery" id="gallery"></div>
+</section>
+
+<!-- ═════════ Services ═════════ -->
+<section class="section" id="services" data-section>
+  <div class="section-head reveal">
+    <span class="eyebrow">Services</span>
+    <h2>Crafted for <em>every</em> moment</h2>
+    <p>Photography and film, tailored to the story you want to tell.</p>
+  </div>
+  <div class="services">
+    <article class="service reveal"><svg class="ic"><use href="/img/icons.svg#heart"/></svg><h3>Wedding Photography</h3><p>Full-day coverage of rituals, portraits and candid emotion — delivered as a timeless gallery and album.</p></article>
+    <article class="service reveal" data-d=".1"><svg class="ic"><use href="/img/icons.svg#film"/></svg><h3>Cinematic Films</h3><p>Highlight reels, teasers and full wedding films with cinematic grading and sound.</p></article>
+    <article class="service reveal" data-d=".2"><svg class="ic"><use href="/img/icons.svg#user"/></svg><h3>Portraits &amp; Shoots</h3><p>Pre-wedding, maternity, family and personal portrait sessions in natural light.</p></article>
+    <article class="service reveal"><svg class="ic"><use href="/img/icons.svg#calendar"/></svg><h3>Events &amp; Concerts</h3><p>Birthdays, corporate events, concerts and celebrations — covered end to end.</p></article>
+    <article class="service reveal" data-d=".1"><svg class="ic"><use href="/img/icons.svg#drone"/></svg><h3>Aerial &amp; Drone</h3><p>Breathtaking aerial photos and video for venues, landscapes and grand entrances.</p></article>
+    <article class="service reveal" data-d=".2"><svg class="ic"><use href="/img/icons.svg#image"/></svg><h3>Albums &amp; Prints</h3><p>Hand-finished albums, fine-art prints and frames to hold your memories for generations.</p></article>
+  </div>
+</section>
+
+<!-- ═════════ Stories ═════════ -->
+<section class="section" id="stories" data-section>
+  <div class="section-head reveal">
+    <span class="eyebrow">Stories</span>
+    <h2>Moments with <em>meaning</em></h2>
+    <p>Behind-the-scenes and the love stories behind our favourite frames.</p>
+  </div>
+  <div class="stories" id="storyGrid"></div>
+</section>
+
+<!-- ═════════ Contact ═════════ -->
+<section class="section" id="contact" data-section>
+  <div class="contact">
+    <div class="contact-info reveal">
+      <span class="eyebrow flush">Contact</span>
+      <h3>Let’s create something timeless.</h3>
+      <p>Tell us about your day, your dates and your vision — we’ll get back within 24 hours.</p>
+      <ul class="info-list">
+        <li><span class="badge"><svg class="ic"><use href="/img/icons.svg#mail"/></svg></span><a id="cEmail" href="#">hello@joshraphotography.com</a></li>
+        <li><span class="badge"><svg class="ic"><use href="/img/icons.svg#whatsapp"/></svg></span><a id="cWa" href="#" target="_blank" rel="noopener">Chat on WhatsApp</a></li>
+        <li><span class="badge"><svg class="ic"><use href="/img/icons.svg#pin"/></svg></span><span id="cLoc">Hyderabad, India</span></li>
+      </ul>
+      <div class="socials">
+        <a href="#" id="lnkIg2" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ic"><use href="/img/icons.svg#instagram"/></svg></a>
+        <a href="#" id="lnkYt2" target="_blank" rel="noopener" aria-label="YouTube"><svg class="ic"><use href="/img/icons.svg#youtube"/></svg></a>
+      </div>
+    </div>
+
+    <form class="form reveal" id="enquiryForm" data-d=".15" novalidate>
+      <div class="field"><label for="fName">Your name *</label><input id="fName" name="name" required maxlength="100" autocomplete="name"></div>
+      <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" maxlength="160" autocomplete="email"></div>
+      <div class="field"><label for="fPhone">Phone / WhatsApp</label><input id="fPhone" name="phone" type="tel" maxlength="30" autocomplete="tel"></div>
+      <div class="field"><label for="fDate">Event date</label><input id="fDate" name="date" type="date"></div>
+      <div class="field full"><label for="fService">I’m looking for</label>
+        <select id="fService" name="service">
+          <option>Wedding Photography</option><option>Cinematic Film</option><option>Portrait / Pre-wedding Shoot</option>
+          <option>Event / Concert</option><option>Aerial / Drone</option><option>Something else</option>
+        </select>
+      </div>
+      <div class="field full"><label for="fMsg">Tell us about it *</label><textarea id="fMsg" name="message" required maxlength="2000"></textarea></div>
+      <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="full form-msg" id="formMsg" role="status"></div>
+      <div class="full"><button class="btn btn-cream" type="submit" id="formBtn">Send Enquiry <svg class="ic" aria-hidden="true"><use href="/img/icons.svg#arrow-right"/></svg></button></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo"><svg class="ic" aria-hidden="true"><use href="/img/icons.svg#logo"/></svg><span class="logo-text"><b>Joshra</b><span>Photography</span></span></a>
+  <span>© <span id="year"></span> Joshra Photography. All rights reserved.</span>
+  <a href="/admin">Admin</a>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Media viewer">
+  <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close"><svg class="ic"><use href="/img/icons.svg#close"/></svg></button>
+  <button class="lb-btn lb-prev" id="lbPrev" type="button" aria-label="Previous"><svg class="ic"><use href="/img/icons.svg#chevron-left"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" type="button" aria-label="Next"><svg class="ic"><use href="/img/icons.svg#chevron-right"/></svg></button>
+  <div class="lb-stage" id="lbStage"></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/js/main.js" defer></script>
 </body>
 </html>
