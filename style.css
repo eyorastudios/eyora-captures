@@ -1133,3 +1133,139 @@ footer {
     grid-row: span 1;
   }
 }
+
+/* ===== EYORA CAPTURES - SERVICES ===== */
+
+.services-section {
+  padding: 110px 6%;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(105, 61, 37, .16), transparent 65%),
+    #130d09;
+}
+
+.services-section .section-heading {
+  max-width: 750px;
+  margin: 0 auto 60px;
+  text-align: center;
+}
+
+.services-section .section-eyebrow {
+  display: block;
+  color: var(--gold-light);
+  font-size: 11px;
+  letter-spacing: 5px;
+  margin-bottom: 16px;
+}
+
+.services-section .section-heading h2 {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(42px, 5vw, 66px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.1;
+}
+
+.services-section .section-heading h2 em {
+  color: var(--gold);
+}
+
+.services-section .services-grid {
+  max-width: 1120px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.services-section .service-card {
+  position: relative;
+  min-height: 205px;
+  padding: 30px;
+  overflow: hidden;
+  border: 1px solid rgba(230, 193, 151, .22);
+  border-radius: 22px;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 239, 216, .13),
+    rgba(255, 239, 216, .045)
+  );
+  backdrop-filter: blur(14px);
+  transition: transform .35s ease, border-color .35s ease,
+              background .35s ease;
+}
+
+.services-section .service-card:hover {
+  transform: translateY(-7px);
+  border-color: rgba(226, 174, 105, .7);
+  background: linear-gradient(
+    135deg,
+    rgba(255, 239, 216, .18),
+    rgba(255, 239, 216, .06)
+  );
+}
+
+.services-section .service-card > span:first-child {
+  position: absolute;
+  top: 25px;
+  right: 27px;
+  color: rgba(235, 196, 148, .55);
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.services-section .service-icon {
+  color: var(--gold);
+  font-size: 29px;
+  line-height: 1;
+  margin-bottom: 25px;
+}
+
+.services-section .service-card h3 {
+  color: var(--cream);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 27px;
+  font-weight: 500;
+  line-height: 1.15;
+  margin-bottom: 12px;
+}
+
+.services-section .service-card p {
+  color: #b9aa9b;
+  font-family: 'DM Sans', Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.75;
+  margin: 0;
+}
+
+/* SERVICES RESPONSIVE */
+
+@media (max-width: 900px) {
+  .services-section .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .services-section {
+    padding: 75px 6%;
+  }
+
+  .services-section .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .services-section .services-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .services-section .service-card {
+    min-height: 180px;
+    padding: 25px;
+  }
+
+  .services-section .service-card h3 {
+    font-size: 25px;
+  }
+}
